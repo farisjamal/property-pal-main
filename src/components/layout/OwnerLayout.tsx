@@ -40,7 +40,7 @@ const OwnerLayout = () => {
               <Building2 className="w-5 h-5 text-primary" />
             </div>
             <div>
-              <span className="block font-semibold text-lg tracking-tight text-foreground">PropertyBook</span>
+              <span className="block font-semibold text-lg tracking-tight text-foreground">PropertyPal</span>
               <span className="block text-[10px] font-medium uppercase tracking-widest text-muted-foreground">Owner Portal</span>
             </div>
           </div>

@@ -1,4 +1,4 @@
-import { Home, Mail, Phone, MapPin } from "lucide-react";
+import { Home, Phone, MapPin } from "lucide-react";
 import { Link } from "react-router-dom";
 
 const footerLinks = {
@@ -25,10 +25,6 @@ const Footer = () => {
               Malaysia's trusted platform for finding rental properties and booking viewings with ease.
             </p>
             <div className="space-y-2">
-              <div className="flex items-center gap-2 text-sm text-muted-foreground">
-                <Mail className="w-3.5 h-3.5 text-primary shrink-0" />
-                <span>hello@propertybook.my</span>
-              </div>
               <div className="flex items-center gap-2 text-sm text-muted-foreground">
                 <Phone className="w-3.5 h-3.5 text-primary shrink-0" />
                 <span>+60 3-1234 5678</span>

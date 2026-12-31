@@ -1,4 +1,4 @@
-import { ArrowRight, Shield, Calendar, MapPin, CheckCircle, Search, Home, Star } from "lucide-react";
+import { ArrowRight, Shield, Calendar, MapPin, CheckCircle, Search, Home } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
 import { useEffect, useState } from "react";
@@ -87,25 +87,6 @@ const Hero = () => {
                     <ArrowRight className="ml-2 w-5 h-5" />
                   </Button>
                 </Link>
-              </div>
-            </ScrollReveal>
-
-            {/* Social Proof */}
-            <ScrollReveal delay={500} animation="fade-up">
-              <div className="flex items-center gap-4 mt-4 bg-background/30 dark:bg-background/10 backdrop-blur-xl border border-white/20 dark:border-white/10 rounded-3xl p-4 shadow-sm w-max mx-auto lg:mx-0">
-                <div className="flex -space-x-3">
-                  {[1, 2, 3, 4].map(i => (
-                    <div key={i} className="w-10 h-10 rounded-full border-2 border-background overflow-hidden bg-muted">
-                       <img src={`https://api.dicebear.com/7.x/avataaars/svg?seed=${i + 15}&backgroundColor=e2e8f0`} alt="user" />
-                    </div>
-                  ))}
-                </div>
-                <div className="flex flex-col">
-                   <div className="flex text-amber-500 gap-0.5">
-                       {[1,2,3,4,5].map(i => <Star key={i} className="w-3.5 h-3.5 fill-current"/>)}
-                   </div>
-                   <span className="text-xs font-semibold text-foreground mt-0.5 text-left">Over 2,000+ Happy Renters</span>
-                </div>
               </div>
             </ScrollReveal>
           </div>
