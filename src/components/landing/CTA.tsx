@@ -36,7 +36,7 @@ const CTA = () => {
               
               <ScrollReveal delay={300} animation="fade-up">
                 <p className="text-lg md:text-xl text-slate-400 mb-12 max-w-2xl mx-auto font-light leading-relaxed">
-                  Join hundreds of tenants who have found their perfect rental property through our streamlined platform.
+                  Find a rental property and book a viewing through our streamlined platform.
                 </p>
               </ScrollReveal>
 
