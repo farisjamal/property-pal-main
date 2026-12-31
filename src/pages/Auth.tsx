@@ -597,7 +597,7 @@ const Auth = () => {
               <>
               <div className="mb-7">
                 <h1 className="text-2xl font-semibold text-foreground tracking-tight">Create account</h1>
-                <p className="text-muted-foreground text-sm mt-1.5">Join thousands of users on PropertyPal</p>
+                <p className="text-muted-foreground text-sm mt-1.5">Find a rental or list your property</p>
               </div>
 
               <form onSubmit={handleRegister} className="space-y-4">
